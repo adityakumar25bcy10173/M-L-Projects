@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya25bcy10173-a11y/M-L-Projects"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/M-L-Projects?style=for-the-badge&logo=github&label=Stars&color=F59E0B" alt="GitHub stars"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/M-L-Projects/network/members"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/M-L-Projects?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/M-L-Projects/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/M-L-Projects?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+  <a href="https://github.com/adityakumar25bcy10173/M-L-Projects"><img src="https://img.shields.io/github/stars/adityakumar25bcy10173/M-L-Projects?style=for-the-badge&logo=github&label=Stars&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/adityakumar25bcy10173/M-L-Projects/network/members"><img src="https://img.shields.io/github/forks/adityakumar25bcy10173/M-L-Projects?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/adityakumar25bcy10173/M-L-Projects/issues"><img src="https://img.shields.io/github/issues/adityakumar25bcy10173/M-L-Projects?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
   <img src="https://img.shields.io/badge/Python-Projects-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python projects">
   <img src="https://img.shields.io/badge/AI%20%26%20ML-Portfolio-10B981?style=for-the-badge" alt="AI and ML portfolio">
 </p>
@@ -143,7 +143,7 @@ There is no single root-level installation command because this repository conta
 3. Clone the repository:
 
    ```bash
-   git clone https://github.com/aditya25bcy10173-a11y/M-L-Projects.git
+   git clone https://github.com/adityakumar25bcy10173/M-L-Projects.git
    cd M-L-Projects
    ```
 
